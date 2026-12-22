@@ -2,7 +2,7 @@
 
 NeuroVoice is a communication button device for non-verbal children. It is designed to record speech and play it back as customizable, one-press messages, without a complex touchscreen. It is a battery-powered AAC (augmentative and alternative communication) device, built around a custom ESP32-S3 circuit board.
 
-[See this project on my website](https://rishonmppaneni.github.io/work)
+[See this project on my website](https://rishonmuppaneni.github.io/work)
 
 <!-- TODO: Why did you make it? Two or three sentences in your own words. -->
 
